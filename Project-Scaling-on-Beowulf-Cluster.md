@@ -19,5 +19,5 @@ Instead of splitting one model, each compute node just runs its own full, indepe
 ## Why load balancing will be a good pick
 
 - Basically, splitting one model only solves a problem we don't have, capacity. 
-- What we actually need is throughput and reliability, more users served at once without the app falling over. 
+- What we actually need is throughput(how many requests the model can handle in a given amount of time) and reliability, more users served at once without the app falling over. 
 - The load balanced approach solves exactly that, with a fraction of the complexity, and it's much easier to demonstrate and explain in a report or a demo.
