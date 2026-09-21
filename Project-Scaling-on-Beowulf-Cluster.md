@@ -16,7 +16,7 @@ Instead of splitting one model, each compute node just runs its own full, indepe
 * The app code barely changes either, since every LM Studio instance speaks the same API no matter which physical node it's running on. 
 * And it scales in a really straightforward way, more available nodes just means more requests handled at once.
 
-## Why it'll be a good pick
+## Why load balancing will be a good pick
 
 - Basically, splitting one model only solves a problem we don't have, capacity. 
 - What we actually need is throughput and reliability, more users served at once without the app falling over. 
